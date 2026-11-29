@@ -214,7 +214,7 @@ server.registerTool(
       "Give your own Apify API token and the actors to check, or all. Returns one health row per actor for the window: run counts by status, failure rate, the latest run, median and slowest duration, slow runs, empty dataset runs, platform usage, a verdict (ok, warning, unhealthy, no_runs) with reasons, and a free alert row for each failed, timed out, aborted, empty, slow, or stuck run. With no token it writes one free row and reads nothing. Pay per event on Apify: 0.003 USD per actor checked.",
     annotations: {
       title: "Check the health of your Apify actors' runs",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
