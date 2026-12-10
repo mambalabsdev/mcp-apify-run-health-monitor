@@ -1,0 +1,47 @@
+{
+  "name": "mamba-apify-run-health-monitor",
+  "displayName": "Apify Run Health Monitor",
+  "version": "1.0.4",
+  "description": "MCP server for Apify Run Health Monitor. Check your own Apify actors for failed, slow, and empty runs on your own token. Runs on Apify.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/apify-run-health-monitor",
+  "repository": "https://github.com/mambalabsdev/mcp-apify-run-health-monitor",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "apify",
+    "monitoring",
+    "failed runs",
+    "alerts",
+    "scraper health"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/apify-run-health-monitor",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-apify-run-health-monitor/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-apify-run-health-monitor": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-apify-run-health-monitor@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
