@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Apify Run Health Monitor actor on Apify. Which of your Apify actors failed, slowed down, or returned nothing.
 
+![Apify Run Health Monitor output sample](docs/screenshots/apify-run-health-monitor.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
